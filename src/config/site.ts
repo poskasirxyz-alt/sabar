@@ -1,0 +1,16 @@
+export const SITE_CONFIG = {
+  name: "ZONA NETIZEN",
+  tagline: "Portal Berita dan Informasi Terkini",
+  description: "ZONA NETIZEN menyajikan berita terkini, terpercaya, dan mendalam dari nasional, teknologi, gaya hidup, olahraga, hiburan, hingga ekonomi.",
+  logoUrl: "https://cdn.phototourl.com/member/2026-08-06-dd5c6385-3c9e-4ee1-9751-df2a871bde54.png",
+  faviconUrl: "https://cdn.phototourl.com/member/2026-08-06-c031a75e-778c-4193-9355-908627a652b3.jpg",
+  fallbackArticleImage: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&q=80&w=1200",
+  fallbackAdImage: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800",
+  contactEmail: "redaksi@zonanetizen.id",
+  facebookUrl: "https://facebook.com/zonanetizen",
+  instagramUrl: "https://instagram.com/zonanetizen",
+  youtubeUrl: "https://youtube.com/@zonanetizen",
+  tiktokUrl: "https://tiktok.com/@zonanetizen",
+  telegramUrl: "https://t.me/zonanetizen",
+  whatsappUrl: "https://wa.me/6281234567890",
+};
